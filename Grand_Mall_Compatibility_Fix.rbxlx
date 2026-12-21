@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <Item class="DataModel" referent="RBX0">
+    <Properties>
+      <string name="Name">Grand Mall</string>
+    </Properties>
+    <Item class="ServerScriptService" referent="RBX1">
+      <Properties>
+        <string name="Name">ServerScriptService</string>
+      </Properties>
+      <Item class="Script" referent="RBX2">
+        <Properties>
+          <string name="Name">BuildMall</string>
+          <bool name="Disabled">false</bool>
+          <ProtectedString name="Source">
+-- Mall Rivals-inspired Roblox mall prototype
+-- Original layout and assets; not a copy of proprietary game files.
+local Workspace = game:GetService("Workspace")
+local Players = game:GetService("Players")
+local Lighting = game:GetService("Lighting")
+local ServerStorage = game:GetService("ServerStorage")
+
+local old = Workspace:FindFirstChild("MallWorld")
+if old then old:Destroy() end
+local world = Instance.new("Folder")
+world.Name = "GrandMall"
+world.Parent = Workspace
+
+local function part(parent, name, size, cf, color, material, anchored)
+    local p = Instance.new("Part")
+    p.Name = name
+    p.Size = size
+    p.CFrame = cf
+    p.Anchored = anchored ~= false
+    p.TopSurface = Enum.SurfaceType.Smooth
+    p.BottomSurface = Enum.SurfaceType.Smooth
+    p.Color = color or Color3.fromRGB(220,220,220)
+    p.Material = material or Enum.Material.SmoothPlastic
+    p.Parent = parent
+    return p
+end
+
+local function neon(parent, name, size, cf, color)
+    local p = part(parent,name,size,cf,color,Enum.Material.Neon,true)
+    p.CanCollide = false
+    return p
+end
+
+local function label(parent, text, size, cf, color)
+    local board = part(parent,"Sign",size,cf,Color3.fromRGB(24,31,46),Enum.Material.SmoothPlastic,true)
+    local gui = Instance.new("SurfaceGui")
+    gui.Face = Enum.NormalId.Front
+    gui.LightInfluence = 0
+    gui.Parent = board
+    local t = Instance.new("TextLabel")
+    t.Size = UDim2.fromScale(1,1)
+    t.BackgroundTransparency = 1
+    t.Text = text
+    t.TextScaled = true
+    t.Font = Enum.Font.GothamBold
+    t.TextColor3 = color or Color3.fromRGB(255,255,255)
+    t.Parent = gui
+    return board
+end
+
+-- Lighting and mall shell
+Lighting.ClockTime = 14
+Lighting.Brightness = 2
+Lighting.Ambient = Color3.fromRGB(145,155,175)
+Lighting.OutdoorAmbient = Color3.fromRGB(130,140,160)
+Lighting.EnvironmentDiffuseScale = 0.45
+Lighting.EnvironmentSpecularScale = 0.5
+part(world,"MallFloor",Vector3.new(190,2,150),CFrame.new(0,-1,0),Color3.fromRGB(224,228,235),Enum.Material.Marble)
+part(world,"Roof",Vector3.new(190,2,150),CFrame.new(0,34,0),Color3.fromRGB(42,50,67),Enum.Material.Concrete)
+part(world,"BackWall",Vector3.new(190,34,2),CFrame.new(0,16,-75),Color3.fromRGB(235,238,245),Enum.Material.Concrete)
+part(world,"FrontWallLeft",Vector3.new(58,34,2),CFrame.new(-66,16,75),Color3.fromRGB(235,238,245),Enum.Material.Concrete)
+part(world,"FrontWallRight",Vector3.new(58,34,2),CFrame.new(66,16,75),Color3.fromRGB(235,238,245),Enum.Material.Concrete)
+part(world,"LeftWall",Vector3.new(2,34,150),CFrame.new(-95,16,0),Color3.fromRGB(235,238,245),Enum.Material.Concrete)
+part(world,"RightWall",Vector3.new(2,34,150),CFrame.new(95,16,0),Color3.fromRGB(235,238,245),Enum.Material.Concrete)
+
+-- Main atrium and decorative ceiling lights
+for x=-72,72,24 do
+    for z=-48,48,24 do
+        part(world,"CeilingPanel",Vector3.new(19,0.35,19),CFrame.new(x,32.8,z),Color3.fromRGB(58,68,88),Enum.Material.Metal)
+        neon(world,"CeilingLight",Vector3.new(12,0.18,0.7),CFrame.new(x,32.55,z),Color3.fromRGB(255,244,210))
+    end
+end
+
+-- Main walkway runners
+part(world,"AtriumRunner",Vector3.new(26,0.12,125),CFrame.new(0,0.08,0),Color3.fromRGB(197,207,220),Enum.Material.Marble)
+for z=-52,52,13 do
+    part(world,"FloorInlay",Vector3.new(0.25,0.04,5),CFrame.new(0,0.17,z),Color3.fromRGB(255,255,255),Enum.Material.Neon)
+end
+
+-- Central fountain
+local fountain = Instance.new("Model"); fountain.Name="CentralFountain"; fountain.Parent=world
+part(fountain,"Base",Vector3.new(15,1,15),CFrame.new(0,0.6,0),Color3.fromRGB(75,91,112),Enum.Material.Marble)
+part(fountain,"Water",Vector3.new(12,0.25,12),CFrame.new(0,1.2,0),Color3.fromRGB(65,180,220),Enum.Material.Glass)
+part(fountain,"Core",Vector3.new(3,3,3),CFrame.new(0,2.7,0),Color3.fromRGB(120,220,245),Enum.Material.Neon)
+for i=0,7 do
+    local a=math.rad(i*45)
+    part(fountain,"FountainPillar",Vector3.new(0.6,2,0.6),CFrame.new(math.cos(a)*5,1.8,math.sin(a)*5),Color3.fromRGB(220,235,245),Enum.Material.Marble)
+end
+
+-- Escalator-style decorative stairs at rear
+for side=-1,1,2 do
+    local x=side*52
+    for i=0,11 do
+        part(world,"EscalatorStep",Vector3.new(7,0.35,2),CFrame.new(x,1+i*0.55,-54+i*1.4),Color3.fromRGB(95,108,128),Enum.Material.Metal)
+    end
+    part(world,"EscalatorRail",Vector3.new(0.35,5,19),CFrame.new(x+side*4,4,-46),Color3.fromRGB(45,55,72),Enum.Material.Metal)
+end
+
+-- Decorative plants
+local function plant(x,z)
+    part(world,"Planter",Vector3.new(5,1.2,5),CFrame.new(x,0.6,z),Color3.fromRGB(85,105,96),Enum.Material.Slate)
+    part(world,"PlantStem",Vector3.new(0.8,5,0.8),CFrame.new(x,3.5,z),Color3.fromRGB(70,125,75),Enum.Material.Wood)
+    for i=1,5 do
+        local a=math.rad(i*72)
+        local leaf=part(world,"Leaf",Vector3.new(0.6,3.5,1.3),CFrame.new(x+math.cos(a)*1.2,4,z+math.sin(a)*1.2)*CFrame.Angles(0,a,math.rad(25)),Color3.fromRGB(65,155,88),Enum.Material.Grass)
+    end
+end
+for _,pos in ipairs({{-15,-55},{15,-55},{-15,55},{15,55},{-82,-58},{82,-58},{-82,58},{82,58}}) do plant(pos[1],pos[2]) end
+
+-- Store plots: four on each side, with storefronts facing atrium.
+local storeColors = {
+    Color3.fromRGB(70,150,220),Color3.fromRGB(232,135,80),Color3.fromRGB(145,105,205),Color3.fromRGB(75,175,135),
+    Color3.fromRGB(220,95,130),Color3.fromRGB(205,170,75),Color3.fromRGB(80,175,190),Color3.fromRGB(150,155,170)
+}
+local storeNames = {"TECH HUB","FASHION BOX","TOY PLANET","FRESH MART","SNEAKER LAB","HOME STYLE","GAME ZONE","CAFE CORNER"}
+local stores = {}
+for i=1,8 do
+    local side = i&lt;=4 and -1 or 1
+    local row = (i-1)%4
+    local z = -51 + row*34
+    local x = side*68
+    local model=Instance.new("Model"); model.Name="Shop_"..i; model.Parent=world
+    model:SetAttribute("ShopId",i)
+    model:SetAttribute("OwnerUserId",0)
+    stores[i]=model
+    local wallColor=Color3.fromRGB(235,238,244)
+    part(model,"Back",Vector3.new(35,15,2),CFrame.new(x,7.5,z+side*13),wallColor,Enum.Material.Concrete)
+    part(model,"SideA",Vector3.new(2,15,26),CFrame.new(x-side*17,7.5,z),wallColor,Enum.Material.Concrete)
+    part(model,"SideB",Vector3.new(2,15,26),CFrame.new(x+side*17,7.5,z),wallColor,Enum.Material.Concrete)
+    part(model,"StoreFloor",Vector3.new(34,0.3,25),CFrame.new(x,0.2,z),Color3.fromRGB(240,240,244),Enum.Material.Tile)
+    part(model,"Header",Vector3.new(35,2,2),CFrame.new(x,15,z-side*13),storeColors[i],Enum.Material.SmoothPlastic)
+    label(model,storeNames[i],Vector3.new(25,4,0.6),CFrame.new(x,12,z-side*13.2)*CFrame.Angles(0,math.rad(side==1 and 180 or 0),0),Color3.new(1,1,1))
+    -- Glass storefront panels
+    for dx=-1,1,2 do
+        local glass=part(model,"Glass",Vector3.new(0.25,9,8),CFrame.new(x+dx*10,5.5,z-side*12.7),Color3.fromRGB(130,210,235),Enum.Material.Glass)
+        glass.Transparency=0.48
+    end
+    -- Shelves and starter products
+    for shelf=1,3 do
+        local sz=z-8+(shelf-1)*8
+        part(model,"Shelf",Vector3.new(12,0.7,2),CFrame.new(x,2.2,sz),Color3.fromRGB(95,105,120),Enum.Material.Metal)
+        for item=1,4 do
+            local c=storeColors[i]
+            local box=part(model,"ProductDisplay",Vector3.new(1.7,2,1.7),CFrame.new(x-4.5+(item-1)*3,3.5,sz),c,Enum.Material.SmoothPlastic)
+            box:SetAttribute("Product",true); box:SetAttribute("IsProduct",true); box:SetAttribute("Stock",10); box:SetAttribute("Price",25)
+        end
+    end
+    -- Checkout counter and prompt
+    local counter=part(model,"CheckoutCounter",Vector3.new(7,3,3),CFrame.new(x-side*10,1.7,z+side*7),Color3.fromRGB(50,62,80),Enum.Material.Wood)
+    local register=part(model,"CashRegister",Vector3.new(2,1,1.5),counter.CFrame*CFrame.new(0,2,0),Color3.fromRGB(35,40,48),Enum.Material.Metal)
+    local prompt=Instance.new("ProximityPrompt")
+    prompt.ActionText="Claim / Manage"
+    prompt.ObjectText=storeNames[i]
+    prompt.HoldDuration=0.5
+    prompt.MaxActivationDistance=12
+    prompt.Parent=register
+    local stockDesk=part(model,"StockDesk",Vector3.new(4,2,3),CFrame.new(x+side*10,1.2,z+side*7),Color3.fromRGB(65,90,115),Enum.Material.Wood)
+    model:SetAttribute("StoreName",storeNames[i])
+end
+
+-- Spawn lobby and welcome board
+part(world,"LobbyMat",Vector3.new(28,0.15,12),CFrame.new(0,0.1,65),Color3.fromRGB(45,75,105),Enum.Material.Fabric)
+label(world,"WELCOME TO THE GRAND MALL",Vector3.new(30,8,1),CFrame.new(0,13,72)*CFrame.Angles(0,math.rad(180),0),Color3.fromRGB(255,225,150))
+local spawn=Instance.new("SpawnLocation")
+spawn.Name="MallSpawn"; spawn.Size=Vector3.new(8,1,8); spawn.CFrame=CFrame.new(0,1,60)
+spawn.Anchored=true; spawn.Neutral=true; spawn.Duration=0; spawn.Parent=world
+
+-- Shop selection and player cash leaderboard
+local function setupPlayer(player)
+    local stats=Instance.new("Folder"); stats.Name="leaderstats"; stats.Parent=player
+    local cash=Instance.new("IntValue"); cash.Name="Cash"; cash.Value=500; cash.Parent=stats
+    local storeValue=Instance.new("IntValue"); storeValue.Name="Store"; storeValue.Value=0; storeValue.Parent=stats
+end
+Players.PlayerAdded:Connect(setupPlayer)
+for _,p in ipairs(Players:GetPlayers()) do if not p:FindFirstChild("leaderstats") then setupPlayer(p) end end
+
+for _,store in ipairs(stores) do
+    local register=store:FindFirstChild("CashRegister",true)
+    local prompt=register and register:FindFirstChildOfClass("ProximityPrompt")
+    if prompt then
+        prompt.Triggered:Connect(function(player)
+            local stats=player:FindFirstChild("leaderstats")
+            if not stats then return end
+            local storeId=store:GetAttribute("StoreId")
+            local owner=store:GetAttribute("OwnerUserId") or 0
+            if owner==0 then
+                -- one store per player
+                for _,s in ipairs(stores) do
+                    if s:GetAttribute("OwnerUserId")==player.UserId then return end
+                end
+                store:SetAttribute("OwnerUserId",player.UserId)
+                stats.Store.Value=storeId
+                local sign=store:FindFirstChild("Sign")
+                if sign then
+                    local gui=sign:FindFirstChildOfClass("SurfaceGui")
+                    local txt=gui and gui:FindFirstChildOfClass("TextLabel")
+                    if txt then txt.Text=player.DisplayName.."'S SHOP" end
+                end
+                prompt.ActionText="Your Store"
+            elseif owner==player.UserId then
+                local cash=stats:FindFirstChild("Cash")
+                if cash then cash.Value=cash.Value+25 end
+            end
+        end)
+    end
+end
+
+-- Ambient mall audio is intentionally omitted; use your own licensed audio.
+world:SetAttribute("Ready", true)
+print("Grand Mall loaded: 8 claimable stores.")
+</ProtectedString>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
