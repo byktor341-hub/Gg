@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <Item class="Script" referent="RBX0">
+    <Properties>
+      <string name="Name">GrandMallServerSystems</string>
+      <bool name="Disabled">false</bool>
+      <ProtectedString name="Source">-- GrandMall server systems: claim a unit, then choose its business type.
+-- Import as a Script and place it in ServerScriptService (or the server script container supported by your editor).
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local DataStoreService = game:GetService("DataStoreService")
+local Lighting = game:GetService("Lighting")
+
+local DATA = DataStoreService:GetDataStore("GrandMall_Save_v2")
+local START_CASH = 2500
+local CLAIM_PRICE = 1000
+local INCOME_PER_MINUTE = 50
+
+local SHOP_TYPES = {
+    "Clothing Store", "Grocery Store", "Electronics", "Restaurant",
+    "Cafe", "Toy Store", "Book Store", "Sports Store"
+}
+local owned = {} -- [shopKey] = {userId = number, shopType = string?}
+
+local chooseEvent = ReplicatedStorage:FindFirstChild("GrandMall_ChooseShopType")
+if not chooseEvent then
+    chooseEvent = Instance.new("RemoteEvent")
+    chooseEvent.Name = "GrandMall_ChooseShopType"
+    chooseEvent.Parent = ReplicatedStorage
+end
+
+Lighting.ClockTime = 14
+Lighting.Brightness = 3
+Lighting.Ambient = Color3.fromRGB(195, 198, 210)
+Lighting.OutdoorAmbient = Color3.fromRGB(175, 180, 190)
+Lighting.GlobalShadows = true
+
+local function getCash(player)
+    local stats = player:FindFirstChild("leaderstats")
+    return stats and stats:FindFirstChild("Cash")
+end
+
+local function save(player)
+    local cash = getCash(player)
+    if not cash then return end
+    local shops = {}
+    for key, data in pairs(owned) do
+        if data.userId == player.UserId then
+            table.insert(shops, {key = key, shopType = data.shopType})
+        end
+    end
+    pcall(function()
+        DATA:SetAsync("player_" .. player.UserId, {cash = cash.Value, shops = shops})
+    end)
+end
+
+Players.PlayerAdded:Connect(function(player)
+    local stats = Instance.new("Folder")
+    stats.Name = "leaderstats"
+    stats.Parent = player
+    local cash = Instance.new("IntValue")
+    cash.Name = "Cash"
+    cash.Value = START_CASH
+    cash.Parent = stats
+
+    local ok, data = pcall(function()
+        return DATA:GetAsync("player_" .. player.UserId)
+    end)
+    if ok and type(data) == "table" then
+        cash.Value = tonumber(data.cash) or START_CASH
+        if type(data.shops) == "table" then
+            for _, item in ipairs(data.shops) do
+                if type(item) == "table" and type(item.key) == "string" then
+                    owned[item.key] = {userId = player.UserId, shopType = item.shopType}
+                end
+            end
+        end
+    end
+end)
+Players.PlayerRemoving:Connect(save)
+
+chooseEvent.OnServerEvent:Connect(function(player, shopKey, shopType)
+    if type(shopKey) ~= "string" or type(shopType) ~= "string" then return end
+    local record = owned[shopKey]
+    if not record or record.userId ~= player.UserId then return end
+    local valid = false
+    for _, t in ipairs(SHOP_TYPES) do
+        if t == shopType then valid = true break end
+    end
+    if not valid then return end
+    record.shopType = shopType
+    local mall = workspace:FindFirstChild("GrandMall_5X_Gardens")
+    if mall then
+        for _, obj in ipairs(mall:GetDescendants()) do
+            if obj:IsA("BasePart") and obj.Name == shopKey .. "_Sign" then
+                obj:SetAttribute("ShopType", shopType)
+                break
+            end
+        end
+    end
+end)
+
+local function attachClaimPrompt(part, shopKey)
+    local prompt = part:FindFirstChildOfClass("ProximityPrompt")
+    if not prompt then
+        prompt = Instance.new("ProximityPrompt")
+        prompt.Name = "ClaimShopPrompt"
+        prompt.ActionText = "Claim shop ($" .. CLAIM_PRICE .. ")"
+        prompt.ObjectText = "Available shop"
+        prompt.HoldDuration = 0.5
+        prompt.MaxActivationDistance = 14
+        prompt.RequiresLineOfSight = false
+        prompt.Parent = part
+    end
+    prompt.Triggered:Connect(function(player)
+        local cash = getCash(player)
+        if not cash then return end
+        if owned[shopKey] then
+            if owned[shopKey].userId == player.UserId then
+                chooseEvent:FireClient(player, shopKey, SHOP_TYPES)
+            end
+            return
+        end
+        if cash.Value &lt; CLAIM_PRICE then return end
+        cash.Value -= CLAIM_PRICE
+        owned[shopKey] = {userId = player.UserId}
+        prompt.ActionText = "Choose shop type"
+        prompt.ObjectText = "Your shop"
+        chooseEvent:FireClient(player, shopKey, SHOP_TYPES)
+    end)
+end
+
+local mall = workspace:FindFirstChild("GrandMall_5X_Gardens")
+if mall then
+    for _, part in ipairs(mall:GetDescendants()) do
+        if part:IsA("BasePart") then
+            local floor = part.Name:match("^(Ground)_Counter_(%d+)$")
+                or part.Name:match("^(Upper)_Counter_(%d+)$")
+            if floor then
+                local shopKey = part.Name:gsub("_Counter_", "_Shop_")
+                attachClaimPrompt(part, shopKey)
+            end
+        end
+    end
+end
+
+task.spawn(function()
+    while true do
+        task.wait(60)
+        for _, player in ipairs(Players:GetPlayers()) do
+            local cash = getCash(player)
+            if cash then
+                local count = 0
+                for _, record in pairs(owned) do
+                    if record.userId == player.UserId and record.shopType then
+                        count += 1
+                    end
+                end
+                cash.Value += count * INCOME_PER_MINUTE
+            end
+        end
+    end
+end)
+
+game:BindToClose(function()
+    for _, player in ipairs(Players:GetPlayers()) do save(player) end
+end)
+</ProtectedString>
+    </Properties>
+  </Item>
+</roblox>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <Item class="LocalScript" referent="RBX0">
+    <Properties>
+      <string name="Name">GrandMallShopPicker</string>
+      <ProtectedString name="Source">-- Shop type picker UI. Place this LocalScript in StarterPlayerScripts.
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local player = Players.LocalPlayer
+local event = ReplicatedStorage:WaitForChild("GrandMall_ChooseShopType")
+
+local oldGui = player:WaitForChild("PlayerGui"):FindFirstChild("GrandMallShopPicker")
+if oldGui then oldGui:Destroy() end
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "GrandMallShopPicker"
+gui.ResetOnSpawn = false
+gui.Enabled = false
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local panel = Instance.new("Frame")
+panel.Size = UDim2.fromScale(0.42, 0.55)
+panel.Position = UDim2.fromScale(0.29, 0.22)
+panel.BackgroundColor3 = Color3.fromRGB(28, 34, 45)
+panel.Parent = gui
+Instance.new("UICorner", panel).CornerRadius = UDim.new(0, 16)
+
+local title = Instance.new("TextLabel")
+title.Size = UDim2.fromScale(1, 0.18)
+title.BackgroundTransparency = 1
+title.Text = "Choose your shop"
+title.TextColor3 = Color3.new(1,1,1)
+title.TextScaled = true
+title.Font = Enum.Font.GothamBold
+title.Parent = panel
+
+local list = Instance.new("ScrollingFrame")
+list.Size = UDim2.fromScale(0.9, 0.68)
+list.Position = UDim2.fromScale(0.05, 0.22)
+list.BackgroundTransparency = 1
+list.ScrollBarThickness = 6
+list.CanvasSize = UDim2.fromScale(0, 0)
+list.Parent = panel
+
+local layout = Instance.new("UIListLayout")
+layout.Padding = UDim.new(0, 8)
+layout.Parent = list
+
+local currentShop
+local function show(shopKey, types)
+    currentShop = shopKey
+    for _, child in ipairs(list:GetChildren()) do
+        if child:IsA("TextButton") then child:Destroy() end
+    end
+    for _, shopType in ipairs(types) do
+        local button = Instance.new("TextButton")
+        button.Size = UDim2.new(1, -8, 0, 44)
+        button.BackgroundColor3 = Color3.fromRGB(64, 118, 170)
+        button.TextColor3 = Color3.new(1,1,1)
+        button.Text = shopType
+        button.TextScaled = true
+        button.Font = Enum.Font.GothamSemibold
+        button.Parent = list
+        Instance.new("UICorner", button).CornerRadius = UDim.new(0, 10)
+        button.MouseButton1Click:Connect(function()
+            event:FireServer(currentShop, shopType)
+            gui.Enabled = false
+        end)
+    end
+    task.wait()
+    list.CanvasSize = UDim2.fromOffset(0, layout.AbsoluteContentSize.Y + 10)
+    gui.Enabled = true
+end
+
+event.OnClientEvent:Connect(show)
+</ProtectedString>
+    </Properties>
+  </Item>
+</roblox>
