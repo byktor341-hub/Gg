@@ -1,0 +1,6191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <External>null</External>
+  <Item class="Model" referent="RBX0">
+    <Properties>
+      <string name="Name">GrandMall_Large_Bright</string>
+    </Properties>
+    <Item class="Part" referent="RBX1">
+      <Properties>
+        <string name="Name">GroundFloor</string>
+        <Vector3 name="Size">
+          <X>315.0</X>
+          <Y>2.5</Y>
+          <Z>227.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0.0</X>
+          <Y>0.0</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Dark stone grey</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX2">
+      <Properties>
+        <string name="Name">UpperFloor</string>
+        <Vector3 name="Size">
+          <X>315.0</X>
+          <Y>2.5</Y>
+          <Z>227.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0.0</X>
+          <Y>30.0</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Dark stone grey</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX3">
+      <Properties>
+        <string name="Name">Roof</string>
+        <Vector3 name="Size">
+          <X>315.0</X>
+          <Y>2.5</Y>
+          <Z>227.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0.0</X>
+          <Y>60.0</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Really black</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX4">
+      <Properties>
+        <string name="Name">OuterWall</string>
+        <Vector3 name="Size">
+          <X>3.5</X>
+          <Y>60.0</Y>
+          <Z>227.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-157.5</X>
+          <Y>30.0</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX5">
+      <Properties>
+        <string name="Name">OuterWall</string>
+        <Vector3 name="Size">
+          <X>3.5</X>
+          <Y>60.0</Y>
+          <Z>227.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>157.5</X>
+          <Y>30.0</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX6">
+      <Properties>
+        <string name="Name">BackWall</string>
+        <Vector3 name="Size">
+          <X>315.0</X>
+          <Y>60.0</Y>
+          <Z>3.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0.0</X>
+          <Y>30.0</Y>
+          <Z>-113.75</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX7">
+      <Properties>
+        <string name="Name">FrontLeftWall</string>
+        <Vector3 name="Size">
+          <X>112.0</X>
+          <Y>60.0</Y>
+          <Z>3.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-101.5</X>
+          <Y>30.0</Y>
+          <Z>113.75</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX8">
+      <Properties>
+        <string name="Name">FrontRightWall</string>
+        <Vector3 name="Size">
+          <X>112.0</X>
+          <Y>60.0</Y>
+          <Z>3.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>101.5</X>
+          <Y>30.0</Y>
+          <Z>113.75</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX9">
+      <Properties>
+        <string name="Name">Column</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>60.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-105.0</X>
+          <Y>30.0</Y>
+          <Z>101.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Black</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX10">
+      <Properties>
+        <string name="Name">Column</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>60.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-52.5</X>
+          <Y>30.0</Y>
+          <Z>101.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Black</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX11">
+      <Properties>
+        <string name="Name">Column</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>60.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0.0</X>
+          <Y>30.0</Y>
+          <Z>101.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Black</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX12">
+      <Properties>
+        <string name="Name">Column</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>60.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>30.0</Y>
+          <Z>101.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Black</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX13">
+      <Properties>
+        <string name="Name">Column</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>60.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>105.0</X>
+          <Y>30.0</Y>
+          <Z>101.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Black</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX14">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>113.75</X>
+          <Y>2.5</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX15">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>116.375</X>
+          <Y>4.375</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX16">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>119.0</X>
+          <Y>6.25</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX17">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>121.625</X>
+          <Y>8.125</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX18">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>124.25</X>
+          <Y>10.0</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX19">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>126.875</X>
+          <Y>11.875</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX20">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>129.5</X>
+          <Y>13.75</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX21">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>132.125</X>
+          <Y>15.625</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX22">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>134.75</X>
+          <Y>17.5</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX23">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>137.375</X>
+          <Y>19.375</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX24">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>140.0</X>
+          <Y>21.25</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX25">
+      <Properties>
+        <string name="Name">StairStep</string>
+        <Vector3 name="Size">
+          <X>5.25</X>
+          <Y>1.25</Y>
+          <Z>28.0</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>142.625</X>
+          <Y>23.125</Y>
+          <Z>0.0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Reddish brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX26">
+      <Properties>
+        <string name="Name">Ground_ShopBack_0</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-122.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX27">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_0</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-137.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX28">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_0</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-107.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX29">
+      <Properties>
+        <string name="Name">Ground_Counter_0</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-122.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX30">
+      <Properties>
+        <string name="Name">Ground_Sign_0</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-122.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX31">
+      <Properties>
+        <string name="Name">Ground_ShopBack_1</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-87.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX32">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_1</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-102.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX33">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_1</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-72.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX34">
+      <Properties>
+        <string name="Name">Ground_Counter_1</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-87.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX35">
+      <Properties>
+        <string name="Name">Ground_Sign_1</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-87.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX36">
+      <Properties>
+        <string name="Name">Ground_ShopBack_2</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-52.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX37">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_2</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-67.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX38">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_2</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-37.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX39">
+      <Properties>
+        <string name="Name">Ground_Counter_2</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-52.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX40">
+      <Properties>
+        <string name="Name">Ground_Sign_2</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-52.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX41">
+      <Properties>
+        <string name="Name">Ground_ShopBack_3</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-17.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX42">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_3</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-32.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX43">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_3</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-2.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX44">
+      <Properties>
+        <string name="Name">Ground_Counter_3</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-17.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX45">
+      <Properties>
+        <string name="Name">Ground_Sign_3</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-17.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX46">
+      <Properties>
+        <string name="Name">Ground_ShopBack_4</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>17.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX47">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_4</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>2.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX48">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_4</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>32.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX49">
+      <Properties>
+        <string name="Name">Ground_Counter_4</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX50">
+      <Properties>
+        <string name="Name">Ground_Sign_4</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>17.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX51">
+      <Properties>
+        <string name="Name">Ground_ShopBack_5</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX52">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_5</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>37.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX53">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_5</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>67.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX54">
+      <Properties>
+        <string name="Name">Ground_Counter_5</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX55">
+      <Properties>
+        <string name="Name">Ground_Sign_5</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX56">
+      <Properties>
+        <string name="Name">Ground_ShopBack_6</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>87.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX57">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_6</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>72.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX58">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_6</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>102.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX59">
+      <Properties>
+        <string name="Name">Ground_Counter_6</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>87.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX60">
+      <Properties>
+        <string name="Name">Ground_Sign_6</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>87.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX61">
+      <Properties>
+        <string name="Name">Ground_ShopBack_7</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>122.5</X>
+          <Y>8.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX62">
+      <Properties>
+        <string name="Name">Ground_ShopSideA_7</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>107.625</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX63">
+      <Properties>
+        <string name="Name">Ground_ShopSideB_7</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>137.375</X>
+          <Y>8.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX64">
+      <Properties>
+        <string name="Name">Ground_Counter_7</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>122.5</X>
+          <Y>5.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX65">
+      <Properties>
+        <string name="Name">Ground_Sign_7</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>122.5</X>
+          <Y>17.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX66">
+      <Properties>
+        <string name="Name">Upper_ShopBack_0</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-122.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX67">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_0</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-137.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX68">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_0</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-107.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX69">
+      <Properties>
+        <string name="Name">Upper_Counter_0</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-122.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX70">
+      <Properties>
+        <string name="Name">Upper_Sign_0</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-122.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX71">
+      <Properties>
+        <string name="Name">Upper_ShopBack_1</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-87.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX72">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_1</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-102.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX73">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_1</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-72.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX74">
+      <Properties>
+        <string name="Name">Upper_Counter_1</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-87.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX75">
+      <Properties>
+        <string name="Name">Upper_Sign_1</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-87.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX76">
+      <Properties>
+        <string name="Name">Upper_ShopBack_2</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-52.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX77">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_2</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-67.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX78">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_2</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-37.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX79">
+      <Properties>
+        <string name="Name">Upper_Counter_2</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-52.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX80">
+      <Properties>
+        <string name="Name">Upper_Sign_2</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-52.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX81">
+      <Properties>
+        <string name="Name">Upper_ShopBack_3</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-17.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX82">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_3</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-32.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX83">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_3</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-2.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX84">
+      <Properties>
+        <string name="Name">Upper_Counter_3</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-17.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX85">
+      <Properties>
+        <string name="Name">Upper_Sign_3</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-17.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX86">
+      <Properties>
+        <string name="Name">Upper_ShopBack_4</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>17.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX87">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_4</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>2.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX88">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_4</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>32.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX89">
+      <Properties>
+        <string name="Name">Upper_Counter_4</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>17.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX90">
+      <Properties>
+        <string name="Name">Upper_Sign_4</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>17.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX91">
+      <Properties>
+        <string name="Name">Upper_ShopBack_5</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX92">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_5</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>37.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX93">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_5</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>67.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX94">
+      <Properties>
+        <string name="Name">Upper_Counter_5</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX95">
+      <Properties>
+        <string name="Name">Upper_Sign_5</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX96">
+      <Properties>
+        <string name="Name">Upper_ShopBack_6</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>87.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX97">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_6</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>72.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX98">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_6</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>102.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX99">
+      <Properties>
+        <string name="Name">Upper_Counter_6</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>87.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX100">
+      <Properties>
+        <string name="Name">Upper_Sign_6</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>87.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX101">
+      <Properties>
+        <string name="Name">Upper_ShopBack_7</string>
+        <Vector3 name="Size">
+          <X>29.75</X>
+          <Y>12.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>122.5</X>
+          <Y>38.75</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX102">
+      <Properties>
+        <string name="Name">Upper_ShopSideA_7</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>107.625</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX103">
+      <Properties>
+        <string name="Name">Upper_ShopSideB_7</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>12.5</Y>
+          <Z>29.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>137.375</X>
+          <Y>38.75</Y>
+          <Z>-58.625</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX104">
+      <Properties>
+        <string name="Name">Upper_Counter_7</string>
+        <Vector3 name="Size">
+          <X>17.5</X>
+          <Y>5.0</Y>
+          <Z>5.25</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>122.5</X>
+          <Y>35.0</Y>
+          <Z>-47.25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Brown</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX105">
+      <Properties>
+        <string name="Name">Upper_Sign_7</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>122.5</X>
+          <Y>47.5</Y>
+          <Z>-73.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX106">
+      <Properties>
+        <string name="Name">DirectoryBoard</string>
+        <Vector3 name="Size">
+          <X>31.5</X>
+          <Y>15.0</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0.0</X>
+          <Y>10.0</Y>
+          <Z>78.75</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX107">
+      <Properties>
+        <string name="Name">PoliceStation</string>
+        <Vector3 name="Size">
+          <X>35.0</X>
+          <Y>12.5</Y>
+          <Z>24.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>131.25</X>
+          <Y>6.25</Y>
+          <Z>78.75</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright blue</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX108">
+      <Properties>
+        <string name="Name">PoliceSign</string>
+        <Vector3 name="Size">
+          <X>21.0</X>
+          <Y>2.5</Y>
+          <Z>1.75</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>131.25</X>
+          <Y>15.0</Y>
+          <Z>78.75</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Bright yellow</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX109">
+      <Properties>
+        <string name="Name">ParkingLine_0</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>0.25</Y>
+          <Z>38.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-122.5</X>
+          <Y>0.25</Y>
+          <Z>143.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX110">
+      <Properties>
+        <string name="Name">ParkingLine_1</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>0.25</Y>
+          <Z>38.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-78.75</X>
+          <Y>0.25</Y>
+          <Z>143.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX111">
+      <Properties>
+        <string name="Name">ParkingLine_2</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>0.25</Y>
+          <Z>38.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-35.0</X>
+          <Y>0.25</Y>
+          <Z>143.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX112">
+      <Properties>
+        <string name="Name">ParkingLine_3</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>0.25</Y>
+          <Z>38.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>8.75</X>
+          <Y>0.25</Y>
+          <Z>143.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX113">
+      <Properties>
+        <string name="Name">ParkingLine_4</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>0.25</Y>
+          <Z>38.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>52.5</X>
+          <Y>0.25</Y>
+          <Z>143.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX114">
+      <Properties>
+        <string name="Name">ParkingLine_5</string>
+        <Vector3 name="Size">
+          <X>1.75</X>
+          <Y>0.25</Y>
+          <Z>38.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>96.25</X>
+          <Y>0.25</Y>
+          <Z>143.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">White</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX115">
+      <Properties>
+        <string name="Name">ParkingLot</string>
+        <Vector3 name="Size">
+          <X>315.0</X>
+          <Y>1.25</Y>
+          <Z>52.5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0.0</X>
+          <Y>-1.25</Y>
+          <Z>143.5</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <string name="BrickColor">Dark stone grey</string>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Model" referent="RBX116">
+      <Properties>
+        <string name="Name">Customer_1</string>
+      </Properties>
+      <Item class="Part" referent="RBX117">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX118">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX119">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX120">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-90.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX121">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-84.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX122">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-88.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX123">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-86.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX124">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX125">
+      <Properties>
+        <string name="Name">Customer_2</string>
+      </Properties>
+      <Item class="Part" referent="RBX126">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX127">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX128">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX129">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-48.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX130">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-42.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX131">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-46.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX132">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-44.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX133">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX134">
+      <Properties>
+        <string name="Name">Customer_3</string>
+      </Properties>
+      <Item class="Part" referent="RBX135">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX136">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX137">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX138">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-6.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX139">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-0.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX140">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-4.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX141">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-2.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX142">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX143">
+      <Properties>
+        <string name="Name">Customer_4</string>
+      </Properties>
+      <Item class="Part" referent="RBX144">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>38.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX145">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>38.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX146">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>38.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX147">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>35.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX148">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>41.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX149">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>37.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX150">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>39.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX151">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX152">
+      <Properties>
+        <string name="Name">Customer_5</string>
+      </Properties>
+      <Item class="Part" referent="RBX153">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>80.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX154">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>80.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX155">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>80.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX156">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>77.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX157">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>83.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX158">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>79.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX159">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>81.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX160">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX161">
+      <Properties>
+        <string name="Name">Customer_6</string>
+      </Properties>
+      <Item class="Part" referent="RBX162">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>7.5</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX163">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX164">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>12.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX165">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-90.125</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX166">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-84.875</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX167">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-88.375</X>
+            <Y>7.25</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX168">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-86.625</X>
+            <Y>7.25</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX169">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX170">
+      <Properties>
+        <string name="Name">Customer_7</string>
+      </Properties>
+      <Item class="Part" referent="RBX171">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>7.5</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX172">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX173">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>12.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX174">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-48.125</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX175">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-42.875</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX176">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-46.375</X>
+            <Y>7.25</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX177">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-44.625</X>
+            <Y>7.25</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX178">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX179">
+      <Properties>
+        <string name="Name">Customer_8</string>
+      </Properties>
+      <Item class="Part" referent="RBX180">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>7.5</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX181">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX182">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>12.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX183">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-6.125</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX184">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-0.875</X>
+            <Y>10.0</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright yellow</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX185">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-4.375</X>
+            <Y>7.25</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX186">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-2.625</X>
+            <Y>7.25</Y>
+            <Z>38.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX187">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX188">
+      <Properties>
+        <string name="Name">Employee_1</string>
+      </Properties>
+      <Item class="Part" referent="RBX189">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX190">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX191">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX192">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-90.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX193">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-84.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX194">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-88.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX195">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-86.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX196">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX197">
+      <Properties>
+        <string name="Name">Employee_2</string>
+      </Properties>
+      <Item class="Part" referent="RBX198">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX199">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX200">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX201">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-48.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX202">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-42.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX203">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-46.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX204">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-44.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX205">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX206">
+      <Properties>
+        <string name="Name">Employee_3</string>
+      </Properties>
+      <Item class="Part" referent="RBX207">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX208">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX209">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-3.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX210">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-6.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX211">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-0.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX212">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-4.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX213">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-2.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX214">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX215">
+      <Properties>
+        <string name="Name">Employee_4</string>
+      </Properties>
+      <Item class="Part" referent="RBX216">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>38.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX217">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>38.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX218">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>38.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX219">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>35.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX220">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>41.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX221">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>37.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX222">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>39.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX223">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX224">
+      <Properties>
+        <string name="Name">Security_1</string>
+      </Properties>
+      <Item class="Part" referent="RBX225">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX226">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX227">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX228">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-90.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX229">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-84.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX230">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-88.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX231">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-86.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX232">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX233">
+      <Properties>
+        <string name="Name">Security_2</string>
+      </Properties>
+      <Item class="Part" referent="RBX234">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX235">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX236">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX237">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-48.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX238">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-42.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX239">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-46.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX240">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-44.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX241">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX242">
+      <Properties>
+        <string name="Name">Police_1</string>
+      </Properties>
+      <Item class="Part" referent="RBX243">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX244">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX245">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-87.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX246">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-90.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX247">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-84.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX248">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-88.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX249">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-86.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX250">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="RBX251">
+      <Properties>
+        <string name="Name">Police_2</string>
+      </Properties>
+      <Item class="Part" referent="RBX252">
+        <Properties>
+          <string name="Name">HumanoidRootPart</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>7.5</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Medium stone grey</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX253">
+        <Properties>
+          <string name="Name">Torso</string>
+          <Vector3 name="Size">
+            <X>3.5</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX254">
+        <Properties>
+          <string name="Name">Head</string>
+          <Vector3 name="Size">
+            <X>2.45</X>
+            <Y>1.75</Y>
+            <Z>2.45</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-45.5</X>
+            <Y>12.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Light orange</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX255">
+        <Properties>
+          <string name="Name">LeftArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-48.125</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX256">
+        <Properties>
+          <string name="Name">RightArm</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-42.875</X>
+            <Y>10.0</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Bright blue</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX257">
+        <Properties>
+          <string name="Name">LeftLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-46.375</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX258">
+        <Properties>
+          <string name="Name">RightLeg</string>
+          <Vector3 name="Size">
+            <X>1.75</X>
+            <Y>2.5</Y>
+            <Z>1.75</Z>
+          </Vector3>
+          <Vector3 name="Position">
+            <X>-44.625</X>
+            <Y>7.25</Y>
+            <Z>17.5</Z>
+          </Vector3>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <string name="BrickColor">Black</string>
+          <float name="Transparency">0</float>
+        </Properties>
+      </Item>
+      <Item class="Humanoid" referent="RBX259">
+        <Properties>
+          <string name="Name">Humanoid</string>
+          <float name="WalkSpeed">10</float>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Script" referent="RBX260">
+      <Properties>
+        <string name="Name">MallSystems</string>
+        <ProtectedString name="Source">-- GrandMall systems: basic server-side prototype
+local Players=game:GetService("Players")
+local DataStoreService=game:GetService("DataStoreService")
+local store=DataStoreService:GetDataStore("GrandMall_PlayerData_v1")
+local START_CASH=500
+local SHOP_COST=250
+local function setup(player)
+ local stats=Instance.new("Folder"); stats.Name="leaderstats"; stats.Parent=player
+ local cash=Instance.new("IntValue"); cash.Name="Cash"; cash.Value=START_CASH; cash.Parent=stats
+ local owned=Instance.new("Folder"); owned.Name="OwnedShops"; owned.Parent=player
+ local ok,data=pcall(function() return store:GetAsync("p_"..player.UserId) end)
+ if ok and type(data)=="table" then cash.Value=data.cash or START_CASH; for _,n in ipairs(data.shops or {}) do local v=Instance.new("BoolValue"); v.Name=n; v.Value=true; v.Parent=owned end end
+end
+local function save(player)
+ local stats=player:FindFirstChild("leaderstats"); local cash=stats and stats:FindFirstChild("Cash"); local owned=player:FindFirstChild("OwnedShops")
+ if not cash then return end; local shops={}
+ if owned then for _,v in ipairs(owned:GetChildren()) do if v.Value then table.insert(shops,v.Name) end end end
+ pcall(function() store:SetAsync("p_"..player.UserId,{cash=cash.Value,shops=shops}) end)
+end
+Players.PlayerAdded:Connect(setup)
+Players.PlayerRemoving:Connect(save)
+game:BindToClose(function() for _,p in ipairs(Players:GetPlayers()) do save(p) end end)
+-- Create purchase prompts on shop counters.
+for _,obj in ipairs(workspace:GetDescendants()) do
+ if obj:IsA("BasePart") and string.find(obj.Name,"Counter") then
+  local prompt=Instance.new("ProximityPrompt"); prompt.ActionText="Buy shop"; prompt.ObjectText="Shop for 250 Cash"; prompt.HoldDuration=1; prompt.Parent=obj
+  prompt.Triggered:Connect(function(player)
+   local cash=player:FindFirstChild("leaderstats") and player.leaderstats:FindFirstChild("Cash"); if not cash or cash.Value&lt;SHOP_COST then return end
+   local owned=player:FindFirstChild("OwnedShops"); if not owned then return end
+   local key=obj.Name; if owned:FindFirstChild(key) then return end
+   cash.Value-=SHOP_COST; local flag=Instance.new("BoolValue"); flag.Name=key; flag.Value=true; flag.Parent=owned
+  end)
+ end
+end
+-- Simple income tick for owned shops.
+task.spawn(function() while true do task.wait(60); for _,p in ipairs(Players:GetPlayers()) do local cash=p:FindFirstChild("leaderstats") and p.leaderstats:FindFirstChild("Cash"); local owned=p:FindFirstChild("OwnedShops"); if cash and owned then cash.Value += #owned:GetChildren()*25 end end end end)
+</ProtectedString>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX10000">
+      <Properties>
+        <string name="Name">CeilingLight_17_-115_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>17</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10001">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10002">
+      <Properties>
+        <string name="Name">CeilingLight_17_-115_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>17</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10003">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10004">
+      <Properties>
+        <string name="Name">CeilingLight_17_-115_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>17</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10005">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10006">
+      <Properties>
+        <string name="Name">CeilingLight_17_-115_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>17</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10007">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10008">
+      <Properties>
+        <string name="Name">CeilingLight_17_-70_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>17</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10009">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10010">
+      <Properties>
+        <string name="Name">CeilingLight_17_-70_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>17</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10011">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10012">
+      <Properties>
+        <string name="Name">CeilingLight_17_-70_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>17</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10013">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10014">
+      <Properties>
+        <string name="Name">CeilingLight_17_-70_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>17</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10015">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10016">
+      <Properties>
+        <string name="Name">CeilingLight_17_-25_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>17</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10017">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10018">
+      <Properties>
+        <string name="Name">CeilingLight_17_-25_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>17</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10019">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10020">
+      <Properties>
+        <string name="Name">CeilingLight_17_-25_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>17</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10021">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10022">
+      <Properties>
+        <string name="Name">CeilingLight_17_-25_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>17</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10023">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10024">
+      <Properties>
+        <string name="Name">CeilingLight_17_25_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>17</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10025">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10026">
+      <Properties>
+        <string name="Name">CeilingLight_17_25_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>17</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10027">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10028">
+      <Properties>
+        <string name="Name">CeilingLight_17_25_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>17</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10029">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10030">
+      <Properties>
+        <string name="Name">CeilingLight_17_25_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>17</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10031">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10032">
+      <Properties>
+        <string name="Name">CeilingLight_17_70_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>17</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10033">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10034">
+      <Properties>
+        <string name="Name">CeilingLight_17_70_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>17</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10035">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10036">
+      <Properties>
+        <string name="Name">CeilingLight_17_70_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>17</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10037">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10038">
+      <Properties>
+        <string name="Name">CeilingLight_17_70_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>17</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10039">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10040">
+      <Properties>
+        <string name="Name">CeilingLight_17_115_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>17</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10041">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10042">
+      <Properties>
+        <string name="Name">CeilingLight_17_115_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>17</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10043">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10044">
+      <Properties>
+        <string name="Name">CeilingLight_17_115_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>17</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10045">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10046">
+      <Properties>
+        <string name="Name">CeilingLight_17_115_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>17</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10047">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10048">
+      <Properties>
+        <string name="Name">CeilingLight_42_-115_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>42</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10049">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10050">
+      <Properties>
+        <string name="Name">CeilingLight_42_-115_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>42</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10051">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10052">
+      <Properties>
+        <string name="Name">CeilingLight_42_-115_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>42</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10053">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10054">
+      <Properties>
+        <string name="Name">CeilingLight_42_-115_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-115</X>
+          <Y>42</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10055">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10056">
+      <Properties>
+        <string name="Name">CeilingLight_42_-70_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>42</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10057">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10058">
+      <Properties>
+        <string name="Name">CeilingLight_42_-70_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>42</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10059">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10060">
+      <Properties>
+        <string name="Name">CeilingLight_42_-70_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>42</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10061">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10062">
+      <Properties>
+        <string name="Name">CeilingLight_42_-70_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-70</X>
+          <Y>42</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10063">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10064">
+      <Properties>
+        <string name="Name">CeilingLight_42_-25_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>42</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10065">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10066">
+      <Properties>
+        <string name="Name">CeilingLight_42_-25_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>42</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10067">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10068">
+      <Properties>
+        <string name="Name">CeilingLight_42_-25_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>42</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10069">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10070">
+      <Properties>
+        <string name="Name">CeilingLight_42_-25_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>-25</X>
+          <Y>42</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10071">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10072">
+      <Properties>
+        <string name="Name">CeilingLight_42_25_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>42</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10073">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10074">
+      <Properties>
+        <string name="Name">CeilingLight_42_25_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>42</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10075">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10076">
+      <Properties>
+        <string name="Name">CeilingLight_42_25_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>42</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10077">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10078">
+      <Properties>
+        <string name="Name">CeilingLight_42_25_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>25</X>
+          <Y>42</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10079">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10080">
+      <Properties>
+        <string name="Name">CeilingLight_42_70_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>42</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10081">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10082">
+      <Properties>
+        <string name="Name">CeilingLight_42_70_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>42</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10083">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10084">
+      <Properties>
+        <string name="Name">CeilingLight_42_70_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>42</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10085">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10086">
+      <Properties>
+        <string name="Name">CeilingLight_42_70_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>70</X>
+          <Y>42</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10087">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10088">
+      <Properties>
+        <string name="Name">CeilingLight_42_115_-70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>42</Y>
+          <Z>-70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10089">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10090">
+      <Properties>
+        <string name="Name">CeilingLight_42_115_-25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>42</Y>
+          <Z>-25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10091">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10092">
+      <Properties>
+        <string name="Name">CeilingLight_42_115_25</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>42</Y>
+          <Z>25</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10093">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10094">
+      <Properties>
+        <string name="Name">CeilingLight_42_115_70</string>
+        <Vector3 name="Size">
+          <X>13</X>
+          <Y>0.6</Y>
+          <Z>5</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>115</X>
+          <Y>42</Y>
+          <Z>70</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">Institutional white</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10095">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10096">
+      <Properties>
+        <string name="Name">AtriumGlow_14</string>
+        <Vector3 name="Size">
+          <X>8</X>
+          <Y>0.35</Y>
+          <Z>190</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>14</Y>
+          <Z>0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">New Yeller</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10097">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX10098">
+      <Properties>
+        <string name="Name">AtriumGlow_39</string>
+        <Vector3 name="Size">
+          <X>8</X>
+          <Y>0.35</Y>
+          <Z>190</Z>
+        </Vector3>
+        <Vector3 name="Position">
+          <X>0</X>
+          <Y>39</Y>
+          <Z>0</Z>
+        </Vector3>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <string name="BrickColor">New Yeller</string>
+        <float name="Transparency">0</float>
+        <token name="Material">288</token>
+      </Properties>
+      <Item class="PointLight" referent="RBX10099">
+        <Properties>
+          <string name="Name">MallBrightLight</string>
+          <float name="Brightness">2.5</float>
+          <float name="Range">38</float>
+          <bool name="Shadows">true</bool>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>0.94</G>
+            <B>0.82</B>
+          </Color3>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

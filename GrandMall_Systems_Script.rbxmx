@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <Item class="Script" referent="RBX0">
+    <Properties>
+      <string name="Name">GrandMallSystems</string>
+      <bool name="Disabled">false</bool>
+      <ProtectedString name="Source">-- GrandMall Systems (Server Script)
+-- Place this Script inside Workspace after importing the mall model.
+-- DataStore saving works only when the experience is published and API access is enabled.
+
+local Players = game:GetService("Players")
+local DataStoreService = game:GetService("DataStoreService")
+local Lighting = game:GetService("Lighting")
+local mall = workspace:FindFirstChild("GrandMall_Large_Bright") or workspace:FindFirstChild("GrandMall_Complete")
+
+local STORE = DataStoreService:GetDataStore("GrandMallPlayerData_v1")
+local START_CASH = 2500
+local SHOP_PRICE = 1000
+local INCOME_PER_TICK = 50
+local ownedShops = {}
+
+-- Brighten the whole experience.
+Lighting.ClockTime = 14
+Lighting.Brightness = 3
+Lighting.Ambient = Color3.fromRGB(190, 190, 205)
+Lighting.OutdoorAmbient = Color3.fromRGB(160, 160, 175)
+Lighting.GlobalShadows = true
+Lighting.EnvironmentDiffuseScale = 1
+Lighting.EnvironmentSpecularScale = 1
+
+-- Add mall lighting to ceiling fixtures and selected structural parts.
+if mall then
+    for _, obj in ipairs(mall:GetDescendants()) do
+        if obj:IsA("BasePart") and (obj.Name:find("CeilingLight") or obj.Name:find("AtriumGlow")) then
+            local light = obj:FindFirstChildOfClass("PointLight")
+            if not light then
+                light = Instance.new("PointLight")
+                light.Name = "MallRuntimeLight"
+                light.Brightness = 2.5
+                light.Range = 38
+                light.Color = Color3.fromRGB(255, 244, 220)
+                light.Shadows = true
+                light.Parent = obj
+            end
+        end
+    end
+end
+
+local function findOrCreatePrompt(part, action, object, distance)
+    local prompt = part:FindFirstChildOfClass("ProximityPrompt")
+    if not prompt then
+        prompt = Instance.new("ProximityPrompt")
+        prompt.ActionText = action
+        prompt.ObjectText = object
+        prompt.HoldDuration = 0.5
+        prompt.MaxActivationDistance = distance or 12
+        prompt.RequiresLineOfSight = false
+        prompt.Parent = part
+    end
+    return prompt
+end
+
+local function setupPlayer(player)
+    local stats = Instance.new("Folder")
+    stats.Name = "leaderstats"
+    stats.Parent = player
+
+    local cash = Instance.new("IntValue")
+    cash.Name = "Cash"
+    cash.Value = START_CASH
+    cash.Parent = stats
+
+    local ok, saved = pcall(function()
+        return STORE:GetAsync("u_" .. player.UserId)
+    end)
+    if ok and type(saved) == "table" then
+        cash.Value = tonumber(saved.Cash) or START_CASH
+        if type(saved.OwnedShops) == "table" then
+            for _, shopName in ipairs(saved.OwnedShops) do
+                ownedShops[shopName] = player.UserId
+            end
+        end
+    end
+end
+
+local function savePlayer(player)
+    local stats = player:FindFirstChild("leaderstats")
+    local cash = stats and stats:FindFirstChild("Cash")
+    if not cash then return end
+    local shops = {}
+    for shopName, userId in pairs(ownedShops) do
+        if userId == player.UserId then
+            table.insert(shops, shopName)
+        end
+    end
+    pcall(function()
+        STORE:SetAsync("u_" .. player.UserId, {
+            Cash = cash.Value,
+            OwnedShops = shops
+        })
+    end)
+end
+
+Players.PlayerAdded:Connect(setupPlayer)
+Players.PlayerRemoving:Connect(savePlayer)
+
+-- Create claim prompts on shop counters. The prompt claims the shop for the player.
+if mall then
+    for _, part in ipairs(mall:GetDescendants()) do
+        if part:IsA("BasePart") and part.Name:find("_Counter_") then
+            local shopName = part.Name:gsub("_Counter_", "_Shop_")
+            local prompt = findOrCreatePrompt(part, "Buy shop ($" .. SHOP_PRICE .. ")", shopName, 12)
+            prompt.Triggered:Connect(function(player)
+                local stats = player:FindFirstChild("leaderstats")
+                local cash = stats and stats:FindFirstChild("Cash")
+                if not cash then return end
+                if ownedShops[shopName] then
+                    if ownedShops[shopName] == player.UserId then
+                        return
+                    end
+                    return
+                end
+                if cash.Value &lt; SHOP_PRICE then return end
+                cash.Value -= SHOP_PRICE
+                ownedShops[shopName] = player.UserId
+                prompt.ActionText = "Owned by " .. player.DisplayName
+            end)
+        end
+    end
+end
+
+-- Passive income for each shop owned by a player.
+task.spawn(function()
+    while true do
+        task.wait(60)
+        for _, player in ipairs(Players:GetPlayers()) do
+            local stats = player:FindFirstChild("leaderstats")
+            local cash = stats and stats:FindFirstChild("Cash")
+            if cash then
+                local count = 0
+                for _, ownerId in pairs(ownedShops) do
+                    if ownerId == player.UserId then count += 1 end
+                end
+                cash.Value += count * INCOME_PER_TICK
+            end
+        end
+    end
+end)
+
+game:BindToClose(function()
+    for _, player in ipairs(Players:GetPlayers()) do
+        savePlayer(player)
+    end
+end)
+</ProtectedString>
+    </Properties>
+  </Item>
+</roblox>
